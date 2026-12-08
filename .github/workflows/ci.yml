@@ -10,6 +10,10 @@ on:
   pull_request:
     branches: [main]
 
+# Auditoría Policía 2026-12-08 (R3): token de solo lectura.
+permissions:
+  contents: read
+
 jobs:
   validate:
     name: Validar (recipe · hooks · status)
