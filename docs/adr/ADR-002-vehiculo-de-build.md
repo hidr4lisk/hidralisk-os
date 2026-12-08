@@ -1,7 +1,7 @@
 # ADR-002 — Vehículo de build: Vib/Vanilla
 
 - **Estado:** ✅ Aceptada (fede, 2026-06-29) · **Fecha:** 2026-06-29
-- **Origen:** resultados de un spike de validación en el Laboratorio (192.168.0.7, KVM)
+- **Origen:** resultados de un spike de validación en el Laboratorio (máquina KVM de la LAN)
 
 ---
 

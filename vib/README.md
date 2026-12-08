@@ -4,7 +4,7 @@ Vehículo elegido en [ADR-002](../docs/adr/ADR-002-vehiculo-de-build.md): **Vib*
 imagen OCI) sobre la base inmutable de **Vanilla OS**, en vez de bootc-on-Debian (descartado por
 inmaduro). `recipe.yml` es la fuente de verdad de la imagen.
 
-## Cómo construir (en el Laboratorio, 192.168.0.7)
+## Cómo construir (en el Laboratorio, la máquina KVM de build)
 
 ```bash
 cd ~/repos/hidralisk-os
