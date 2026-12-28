@@ -54,7 +54,8 @@ jobs:
           # sh (dash) es el interprete real de los hooks (#!/bin/sh) y de build.sh/apt-shim;
           # el firstboot es #!/bin/bash. Validar cada uno con SU interprete.
           for f in iso/hooks/*.chroot vib/build.sh vib/sources/hidralisk/apt-shim; do
-            sh -n "$f" && echo "  ok: $f"
+            sh -n "$f" || exit 1   # con `&&` el error quedaba tapado por el set -e
+            echo "  ok: $f"
           done
           bash -n vib/sources/hidralisk/branding/hidralisk-firstboot \
             && echo "  ok: vib/sources/hidralisk/branding/hidralisk-firstboot"
